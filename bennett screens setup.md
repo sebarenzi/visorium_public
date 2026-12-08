@@ -17,9 +17,9 @@ Once the Visorium server for Bennett displays has been configured, the next step
 **Stores:**
  Click on the Stores menu option. On the screen that lists the stores, select "+ New Store" and configure your new store. The only required field is the Name.
 
-<img src="https://github.com/sebarenzi/visorium/blob/main/images/portal-new-store.png" alt="new store" width="50%" />
+<img src="https://github.com/sebarenzi/visorium_public/blob/main/images/portal-new-store.png" alt="new store" width="50%" />
 
 **Devices:**
  Click on the Devices menu option. On the screen that lists the devices, select "+ New Device" and configure your new device. It is important to select Bennett DPT as the Type; otherwise, it will not synchronize correctly.
 
-<img src="https://github.com/sebarenzi/visorium/blob/main/images/portal-new-device.png" alt="new device" width="50%" />
+<img src="https://github.com/sebarenzi/visorium_public/blob/main/images/portal-new-device.png" alt="new device" width="50%" />
