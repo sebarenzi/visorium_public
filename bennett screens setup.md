@@ -6,6 +6,8 @@ The Bennett DCRs communicate with a third-party system that is capable of upload
 
 The Controlling System (Visorium), the MQTT Broker (Mosquitto), and all display screens must reside on the same network, or at least be able to communicate with each other through appropriate routing rules.
 
+The server or the Virtual MAchine that runs the MQTT Broker (Mosquitto) needs to have the port 1884 open to receive connection from de DCRs
+
 The diagram below illustrates the components that make up the solution and how they interact with one another.
 
 
