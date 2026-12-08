@@ -12,4 +12,4 @@
 |Raspbian (Visorium edge) media path|||/home/admin/bennett/|
 |Azure VM|20.151.8.178||user: visoriumadmin pass: vmvisorium#2026|
 
-![alt text](https://github.com/sebarenzi/visorium/blob/main/images/option28.png "Logo Title Text 1")
+![alt text](https://github.com/sebarenzi/visorium/blob/main/images/option28.png "Option 28 screen")

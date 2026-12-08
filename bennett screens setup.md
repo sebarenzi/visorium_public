@@ -8,3 +8,4 @@ The Controlling System (Visorium), the MQTT Broker (Mosquitto), and all display 
 
 The diagram below illustrates the components that make up the solution and how they interact with one another.
 
+![alt text](https://github.com/sebarenzi/visorium/blob/main/images/bennet_components-diagram.png "Option 28 screen")
