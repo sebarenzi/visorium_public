@@ -1,0 +1,10 @@
+# Bennett DCR configuration in Visorium
+
+## Introduction
+
+The Bennett DCRs communicate with a third-party system that is capable of uploading media content and retrieving the associated telemetry. This communication is carried out through an MQTT broker and a Controlling System.
+
+The Controlling System (Visorium), the MQTT Broker (Mosquitto), and all display screens must reside on the same network, or at least be able to communicate with each other through appropriate routing rules.
+
+The diagram below illustrates the components that make up the solution and how they interact with one another.
+
