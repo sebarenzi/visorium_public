@@ -2,7 +2,7 @@
 
 With the right soft keys press the following password to gain access to programming modes:
 
-<img src="https://github.com/sebarenzi/visorium/blob/main/images/bennett-right-keypad.png" alt="Bennet Right Keypad" width="50%" />
+<img src="https://github.com/sebarenzi/visorium/blob/main/images/bennett-right-keypad.png" alt="Bennet Right Keypad" width="20%" />
 
 •	Manager Mode Password: 122114
 
