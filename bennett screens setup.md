@@ -39,4 +39,6 @@ Click **Generate and Upload**.
 
 The Controlling System will detect the new file almost immediately and apply it locally, enabling it to manage the Bennett DCRs on the local network.
 
+## Telemetry Data Collection
 
+Telemetry data (the number of plays for each media asset) is processed locally by the Controlling System. Every two minutes, the data is aggregated and reported to the cloud, where it can be visualized and used for reporting purposes.
