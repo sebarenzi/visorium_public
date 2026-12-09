@@ -1,12 +1,12 @@
-# Bennett DCR configuration in Visorium
+# Bennett Simply Secure Payment (SSP) configuration in Visorium
 
 ## Infrastructure
 
-The Bennett DCRs communicate with a third-party system that is capable of uploading media content and retrieving the associated telemetry. This communication is carried out through an MQTT broker and a Controlling System.
+The Bennett SSPs communicate with a third-party system that is capable of uploading media content and retrieving the associated telemetry. This communication is carried out through an MQTT broker and a Controlling System.
 
 The Controlling System (Visorium), the MQTT Broker (Mosquitto), and all display screens must reside on the same network, or at least be able to communicate with each other through appropriate routing rules.
 
-The server or the Virtual Machine that runs the MQTT Broker (Mosquitto) needs to have the port 1884 open to receive connection from de DCRs and Controlling System.
+The server or the Virtual Machine that runs the MQTT Broker (Mosquitto) needs to have the port 1884 open to receive connection from de SSPs and Controlling System.
 
 The server or the Virtual Machine needs access to the internet using HTTPS (port 443) to access the blob files hosted in Azure Blob Storageb
 
@@ -39,7 +39,7 @@ To ensure that the Controlling System receives the complete database of Stores a
 From the **BENNETT REPORTS** menu, select **Store Reports**.
 Click **Generate and Upload**.
 
-The Controlling System will detect the new file almost immediately and apply it locally, enabling it to manage the Bennett DCRs on the local network.
+The Controlling System will detect the new file almost immediately and apply it locally, enabling it to manage the Bennett SSPs on the local network.
 
 ## Telemetry Data Collection
 
