@@ -10,7 +10,7 @@ The server or the Virtual MAchine that runs the MQTT Broker (Mosquitto) needs to
 
 The diagram below illustrates the components that make up the solution and how they interact with one another.
 
-<img src="https://github.com/sebarenzi/visorium/blob/main/images/bennet_components-diagram.png" alt="Components diagram" width="50%" />
+<img src="https://github.com/sebarenzi/visorium/blob/main/images/bennet_components-diagram.png" alt="Components diagram" width="50%" align="center" />
 
 ## Portal Configuration
 
