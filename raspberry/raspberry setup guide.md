@@ -69,7 +69,7 @@ Writing and verifying take several minutes (the speed depends on the card). **Do
 
 When you see **Write complete!**, the drive has been ejected automatically. Remove it and click **FINISH**.
 
-![Write complete](<images/raspberry setup guide/07-imager-done.png>)
+![Write complete](<../images/raspberry setup guide/07-imager-done.png>)
 
 > To prepare several devices, click **WRITE ANOTHER** and repeat from Step 3 with the next card. Every device generates its own ID and hotspot name on first boot, so the same image can be used on all of them.
 
@@ -133,7 +133,7 @@ Once the device is online, it checks in with the Visorium server:
 
 On hardware whose WiFi chip can't run a hotspot (or if the hotspot is disabled), the setup screen only shows:
 
-![No internet, no hotspot](<images/raspberry setup guide/09-edge-no-internet-no-hotspot.png>)
+![No internet, no hotspot](<../images/raspberry setup guide/09-edge-no-internet-no-hotspot.png>)
 
 In that case, connect the device to the internet in one of these ways:
 
