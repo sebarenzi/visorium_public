@@ -14,7 +14,6 @@ With the right soft keys press the following password to gain access to programm
 -	**Identifier Type:** Extended
 - 	**Quality-of-Service:** 0
 
-After seting up the configuration, restart de SSP (Mode 9)
-
-
 <img src="https://github.com/sebarenzi/visorium/blob/main/images/option28.png" alt="Mode 28 Configuration" width="50%" />
+
+After seting up the configuration, restart de SSP (Mode 9)
