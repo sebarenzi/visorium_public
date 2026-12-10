@@ -26,7 +26,8 @@ Step-by-step guide to flash the Visorium Edge image onto an SD card / USB drive,
 
 Open **Raspberry Pi Imager**, select your Raspberry Pi model (e.g. **Raspberry Pi 5**) and click **NEXT**.
 
-![Select your Raspberry Pi device](images/setup-guide/01-imager-device.png)
+<img src="https://github.com/sebarenzi/visorium_public/blob/main/images/setup-guide/01-imager-device.png" alt="Select your Raspberry Pi device" width="50%" />
+
 
 ### Step 2. Select the operating system
 
