@@ -1,4 +1,4 @@
-# Bennett Simply Secure Payment (SSP) configuration in Visorium
+# Visorium Edge — Bennett Simply Secure Payment (SSP) configuration guide
 
 ## Infrastructure
 
