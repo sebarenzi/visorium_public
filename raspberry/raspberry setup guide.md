@@ -33,7 +33,7 @@ Open **Raspberry Pi Imager**, select your Raspberry Pi model (e.g. **Raspberry P
 
 Scroll to the bottom of the list and choose **Use custom** — *Select a custom .img from your computer*. Browse to the Visorium Edge `.zip` file and open it. Click **NEXT**.
 
-![Choose operating system → Use custom](<images/raspberry setup guide/02-imager-os-custom.png>)
+![Choose operating system → Use custom](<../images/raspberry setup guide/02-imager-os-custom.png>)
 
 > If the file picker doesn't show the `.zip`, change the file type filter to *All files*.
 
@@ -41,7 +41,7 @@ Scroll to the bottom of the list and choose **Use custom** — *Select a custom 
 
 Insert the SD card / USB drive and select it from the list. Click **NEXT**.
 
-![Select your storage device](<images/raspberry setup guide/03-imager-storage.png>)
+![Select your storage device](<../images/raspberry setup guide/03-imager-storage.png>)
 
 > ⚠️ **Check the size carefully.** In this example the target is the **63.8 GB "Mass Storage Device"**, *not* the 2 TB external disk. Keep **Exclude system drives** checked. If you are unsure which one it is, unplug the card, see which entry disappears, and plug it back in.
 
