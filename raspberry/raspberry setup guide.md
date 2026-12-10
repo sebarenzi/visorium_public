@@ -26,14 +26,14 @@ Step-by-step guide to flash the Visorium Edge image onto an SD card / USB drive,
 
 Open **Raspberry Pi Imager**, select your Raspberry Pi model (e.g. **Raspberry Pi 5**) and click **NEXT**.
 
-<img src="https://github.com/sebarenzi/visorium_public/blob/main/images/setup-guide/01-imager-device.png" alt="Select your Raspberry Pi device" width="50%" />
+<img src="https://github.com/sebarenzi/visorium_public/blob/main/images/raspberry setup guide/01-imager-device.png" alt="Select your Raspberry Pi device" width="50%" />
 
 
 ### Step 2. Select the operating system
 
 Scroll to the bottom of the list and choose **Use custom** — *Select a custom .img from your computer*. Browse to the Visorium Edge `.zip` file and open it. Click **NEXT**.
 
-![Choose operating system → Use custom](images/setup-guide/02-imager-os-custom.png)
+![Choose operating system → Use custom](images/raspberry setup guide/02-imager-os-custom.png)
 
 > If the file picker doesn't show the `.zip`, change the file type filter to *All files*.
 
@@ -41,7 +41,7 @@ Scroll to the bottom of the list and choose **Use custom** — *Select a custom 
 
 Insert the SD card / USB drive and select it from the list. Click **NEXT**.
 
-![Select your storage device](images/setup-guide/03-imager-storage.png)
+![Select your storage device](images/raspberry setup guide/03-imager-storage.png)
 
 > ⚠️ **Check the size carefully.** In this example the target is the **63.8 GB "Mass Storage Device"**, *not* the 2 TB external disk. Keep **Exclude system drives** checked. If you are unsure which one it is, unplug the card, see which entry disappears, and plug it back in.
 
@@ -53,23 +53,23 @@ If Imager offers to apply OS customisation settings (hostname, user, WiFi, SSH�
 
 Check the summary — Device, Operating system and Storage — and click **WRITE**.
 
-![Write image summary](images/setup-guide/04-imager-summary.png)
+![Write image summary](images/raspberry setup guide/04-imager-summary.png)
 
 Imager warns that **all data on the selected drive will be erased**. Confirm the drive name is right, then click **I UNDERSTAND, ERASE AND WRITE**. Windows may ask for administrator permission.
 
-![Erase confirmation](images/setup-guide/05-imager-erase-confirm.png)
+![Erase confirmation](images/raspberry setup guide/05-imager-erase-confirm.png)
 
 ### Step 6. Wait for it to finish
 
 Writing and verifying take several minutes (the speed depends on the card). **Do not unplug the drive** while it is in progress.
 
-![Writing in progress](images/setup-guide/06-imager-writing.png)
+![Writing in progress](images/raspberry setup guide/06-imager-writing.png)
 
 ### Step 7. Remove the drive
 
 When you see **Write complete!**, the drive has been ejected automatically. Remove it and click **FINISH**.
 
-![Write complete](images/setup-guide/07-imager-done.png)
+![Write complete](images/raspberry setup guide/07-imager-done.png)
 
 > To prepare several devices, click **WRITE ANOTHER** and repeat from Step 3 with the next card. Every device generates its own ID and hotspot name on first boot, so the same image can be used on all of them.
 
@@ -89,7 +89,7 @@ When you see **Write complete!**, the drive has been ejected automatically. Remo
 
 If the device has no internet connection (and no content saved yet), Visorium Edge shows this screen full-screen:
 
-![This device has no internet connection](images/setup-guide/08-edge-no-internet-hotspot.png)
+![This device has no internet connection](images/raspberry setup guide/08-edge-no-internet-hotspot.png)
 
 Each device creates its own WiFi hotspot called **`VisoriumEdgeXXXX`**, where `XXXX` is a code unique to that device (in the example, `VisoriumEdge3F2A`). The screen shows the exact name for that device.
 
@@ -133,7 +133,7 @@ Once the device is online, it checks in with the Visorium server:
 
 On hardware whose WiFi chip can't run a hotspot (or if the hotspot is disabled), the setup screen only shows:
 
-![No internet, no hotspot](images/setup-guide/09-edge-no-internet-no-hotspot.png)
+![No internet, no hotspot](images/raspberry setup guide/09-edge-no-internet-no-hotspot.png)
 
 In that case, connect the device to the internet in one of these ways:
 
