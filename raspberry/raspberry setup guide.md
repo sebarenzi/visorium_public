@@ -89,7 +89,7 @@ When you see **Write complete!**, the drive has been ejected automatically. Remo
 
 If the device has no internet connection (and no content saved yet), Visorium Edge shows this screen full-screen:
 
-![This device has no internet connection](<images/raspberry setup guide/08-edge-no-internet-hotspot.png>)
+![This device has no internet connection](<../images/raspberry setup guide/08-edge-no-internet-hotspot.png>)
 
 Each device creates its own WiFi hotspot called **`VisoriumEdgeXXXX`**, where `XXXX` is a code unique to that device (in the example, `VisoriumEdge3F2A`). The screen shows the exact name for that device.
 
