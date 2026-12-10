@@ -53,17 +53,17 @@ If Imager offers to apply OS customisation settings (hostname, user, WiFi, SSH�
 
 Check the summary — Device, Operating system and Storage — and click **WRITE**.
 
-![Write image summary](<images/raspberry setup guide/04-imager-summary.png>)
+![Write image summary](<../images/raspberry setup guide/04-imager-summary.png>)
 
 Imager warns that **all data on the selected drive will be erased**. Confirm the drive name is right, then click **I UNDERSTAND, ERASE AND WRITE**. Windows may ask for administrator permission.
 
-![Erase confirmation](<images/raspberry setup guide/05-imager-erase-confirm.png>)
+![Erase confirmation](<../images/raspberry setup guide/05-imager-erase-confirm.png>)
 
 ### Step 6. Wait for it to finish
 
 Writing and verifying take several minutes (the speed depends on the card). **Do not unplug the drive** while it is in progress.
 
-![Writing in progress](<images/raspberry setup guide/06-imager-writing.png>)
+![Writing in progress](<../images/raspberry setup guide/06-imager-writing.png>)
 
 ### Step 7. Remove the drive
 
